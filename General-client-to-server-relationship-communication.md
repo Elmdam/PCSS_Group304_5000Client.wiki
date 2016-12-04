@@ -1,2 +1,3 @@
 The client and server communicates through the use of TCP. The client will send a package to the server, within this package lies a message. The server then receive this message, translates it to a string and puts it through a switch-statement which determines what to do with the information given.
+
 The same goes for the client. When the client receive information from the server, it also gets put in to a switch-statement that determines what do with the information.
