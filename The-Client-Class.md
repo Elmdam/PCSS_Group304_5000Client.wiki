@@ -1,3 +1,4 @@
+# The Client Class
 Here we go in-depth with the client class and its methods.
 
 The client class inherits the game class. The game class is discussed in another page.
