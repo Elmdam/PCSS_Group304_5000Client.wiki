@@ -8,5 +8,5 @@
 * You now get some options, choose one of them.
 
     - if you choose “collect”, you can collect more points from the dices that you have
-    - If you choose “roll”, you can roll the dices you have back again and choose dices with points
-    - If you choose “end”, it will tell you to write “end turn” for your turn to end (then the next player can start).
+    - If you choose “roll”, you have to type "roll dice " afterwards. You can roll the dices you have back again and type "choose dice" that gives points
+    - If you choose “end”, you have to type "end turn" for your turn to end (then the next player can start).
